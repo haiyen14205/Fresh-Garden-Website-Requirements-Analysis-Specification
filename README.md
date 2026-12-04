@@ -1,8 +1,8 @@
-# 🌱 Fresh Garden Website – Requirements Analysis & Specification
+#  Fresh Garden Website – Requirements Analysis & Specification
 
 ---
 
-## 📌 1. Project Overview
+##  1. Project Overview
 
 **Fresh Garden Website** is an academic Business Analysis project focused on analyzing and specifying business requirements for a website development initiative.
 
@@ -12,7 +12,7 @@ The project emphasizes the Business Analyst's role in bridging the gap between b
 
 ---
 
-## 🎯 2. Project Objectives
+##  2. Project Objectives
 
 - Understand business needs and stakeholder expectations.
 - Identify and analyze functional requirements.
@@ -23,7 +23,7 @@ The project emphasizes the Business Analyst's role in bridging the gap between b
 
 ---
 
-## 🔍 3. Project Scope
+##  3. Project Scope
 
 The project focuses on the following activities:
 
@@ -51,7 +51,7 @@ Apply standard modeling techniques to visualize system requirements and business
 
 ---
 
-## 📂 4. Key Deliverables
+##  4. Key Deliverables
 
 | Deliverable | Description |
 |:---|:---|
@@ -64,7 +64,7 @@ Apply standard modeling techniques to visualize system requirements and business
 
 ---
 
-## 🛠️ 5. Business Analysis Techniques & Skills
+##  5. Business Analysis Techniques & Skills
 
 **Requirements Engineering**
 
@@ -88,7 +88,7 @@ Apply standard modeling techniques to visualize system requirements and business
 
 ---
 
-## 🔄 6. Project Workflow
+##  6. Project Workflow
 
 1. **Business Understanding:** Understand the business context and project objectives.
 2. **Requirements Elicitation:** Prepare interview plans and collect stakeholder requirements.
@@ -98,7 +98,7 @@ Apply standard modeling techniques to visualize system requirements and business
 
 ---
 
-## 📋 7. Project Information
+##  7. Project Information
 
 - **Project Name:** Fresh Garden Website – Requirements Analysis & Specification
 - **Project Type:** Academic Project / Business Analysis
@@ -108,7 +108,7 @@ Apply standard modeling techniques to visualize system requirements and business
 
 ---
 
-## 💡 8. Learning Outcomes
+##  8. Learning Outcomes
 
 Through this project, I gained practical experience in:
 
