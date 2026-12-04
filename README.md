@@ -1,16 +1,13 @@
 #  Fresh Garden Website – Requirements Analysis & Specification
 
----
+
 
 ##  1. Project Overview
-
 **Fresh Garden Website** is an academic Business Analysis project focused on analyzing and specifying business requirements for a website development initiative.
 
 The project aims to understand business needs, identify stakeholder expectations, define system requirements, and translate business needs into structured functional specifications and system models.
 
 The project emphasizes the Business Analyst's role in bridging the gap between business requirements and technical solutions.
-
----
 
 ##  2. Project Objectives
 
@@ -20,8 +17,6 @@ The project emphasizes the Business Analyst's role in bridging the gap between b
 - Document system behavior and business workflows.
 - Model system requirements using standard Business Analysis diagrams.
 - Provide structured documentation to support the website development process.
-
----
 
 ##  3. Project Scope
 
@@ -49,8 +44,6 @@ Apply standard modeling techniques to visualize system requirements and business
 - **Activity Diagram:** Illustrate business workflows and the sequence of activities.
 - **Entity Relationship Diagram (ERD):** Model data entities and their relationships.
 
----
-
 ##  4. Key Deliverables
 
 | Deliverable | Description |
@@ -61,8 +54,6 @@ Apply standard modeling techniques to visualize system requirements and business
 | **Use Case Diagram** | Visualization of actors and system functionalities. |
 | **Activity Diagram** | Representation of business processes and workflows. |
 | **ERD** | Conceptual representation of data entities and relationships. |
-
----
 
 ##  5. Business Analysis Techniques & Skills
 
@@ -86,8 +77,6 @@ Apply standard modeling techniques to visualize system requirements and business
 - Analytical Thinking
 - Problem Solving
 
----
-
 ##  6. Project Workflow
 
 1. **Business Understanding:** Understand the business context and project objectives.
@@ -96,8 +85,6 @@ Apply standard modeling techniques to visualize system requirements and business
 4. **System Modeling:** Develop Use Case Diagrams, Activity Diagrams, and ERD.
 5. **Documentation:** Consolidate analysis results and document system requirements.
 
----
-
 ##  7. Project Information
 
 - **Project Name:** Fresh Garden Website – Requirements Analysis & Specification
@@ -105,8 +92,6 @@ Apply standard modeling techniques to visualize system requirements and business
 - **Project Period:** 2025
 - **Role:** Business Analyst
 - **Main Focus:** Requirements Elicitation, Requirements Analysis, System Modeling, and Documentation.
-
----
 
 ##  8. Learning Outcomes
 
